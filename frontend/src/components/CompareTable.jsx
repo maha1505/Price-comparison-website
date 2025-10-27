@@ -92,7 +92,7 @@ const CompareTable = ({ listings }) => {
                 </TableCell>
                 <TableCell>
                   <Chip
-                    label={`${listing.trust_score || 0}/10`}
+                    label={`${listing.trust_score || 0}/100`}
                     color={getTrustScoreColor(listing.trust_score || 0)}
                     size="small"
                   />
